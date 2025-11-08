@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{ 
+    width: 100vw;
+    height: 100vh;
+}
+
+#contenedor {
+    display: flex;
+    width: 100%;
+    height: 90%;
+}
+
+#principal {
+    width: 30%;
+    display: flex;
+    flex-wrap: wrap;
+    height: 100%;
+}
+
+header,
+nav,
+main,
+aside,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header {
+  background-color: blue;
+  width: 100%;
+  height: 10%;
+  
+}
+
+nav {
+  background-color: red;
+  width: 50%;
+  height: 90%;
+}
+
+aside {
+  background-color: greenyellow;
+  width: 50%;
+  height: 90%;
+}
+
+#contenedor-main{
+    width: 70%;
+}
+
+main {
+  background-color: orange;
+  width: 100%;
+  height: 100%;
+  
+}
+
+footer {
+  background-color: green;
+  height: 10%;
+  }
+
+
+
+@media (max-width: 768px){
+    #contenedor{
+        display: flex;
+        flex-direction: column;
+    }
+
+    #principal {
+    display: flex;
+    width: 100%;
+    height: 15%; 
+}
+ 
+#contenedor-main{
+    width: 100%;
+    height: 85%;
+}
+
+header {
+  background-color: blue;
+  width: 100%;
+  height: 30%;
+}
+
+nav {
+  background-color: red;
+  height: 70%;
+ 
+}
+
+aside {
+     height: 70%;
+  background-color: greenyellow;
+  
+}
+
+main {
+  background-color: orange;
+  width: 100%;
+  height: 100%  
+
+}}
+
+
+@media (max-width: 320px) {
+
+     #contenedor{
+        display: flex;
+        flex-direction: column;
+      }
+
+    #principal{
+        width: 100%;
+        height: 15%;
+        display: flex;
+        flex-wrap: wrap;      
+    }
+
+    #contenedor-main{
+    width: 100%;
+    height: 85%;
+}
+
+header {
+  background-color: blue;
+  width: 100%;
+  height: 33%;
+}
+
+    nav {
+  background-color: red;
+  height: 33%;
+  width: 100%;
+ 
+}
+
+aside {
+     height: 34%;
+     width: 100%;
+  background-color: greenyellow;
+  
+}
+    
+}

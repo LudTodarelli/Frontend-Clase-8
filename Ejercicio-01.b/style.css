@@ -1,0 +1,32 @@
+* {
+
+    font-family: "Oswald", sans-serif;
+}
+
+#contenedor {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    justify-content: center;
+    height: 1500px;
+    align-items: center;
+}
+
+h1 {
+    font-size: 3em;
+}
+
+h2 {
+    font-size: 2em;
+}
+
+h3 {
+    font-size: 1,5em;
+}
+
+
+@media (min-width: 600px) and (max-width: 1200px) {
+    body {
+        font-size: 2em;
+    }
+}
